@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang chủ | Blog Lập trình của Toản</title>
+    <link rel="stylesheet" href="css/home.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading" id="loading">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Floating Elements -->
+    <div class="floating-element">💻</div>
+    <div class="floating-element">🚀</div>
+    <div class="floating-element">⚡</div>
+    <header class="navbar fade-in">
+        <div class="logo">
+            <a href="home.html" style="text-decoration: none; color: inherit;">HUYNH VAN TOAN</a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="home.html" class="active">HOME</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="blog.html">BLOG</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text fade-in fade-in-delay-1">
+            <h1 id="typing-text">CODE WITH PASSION<br> BUILD WITH PURPOSE<br>SUCCESS FOLLOWS<br>NATURALLY</h1>
+        </div>
+        <div class="hero-image fade-in fade-in-delay-2">
+            <img src="images/anhtoancv.jpg" alt="Ảnh cá nhân">
+        </div>
+    </section>
+
+    <!-- Music Player -->
+    <section class="music-player-section fade-in fade-in-delay-3">
+        <div class="music-player">
+            <div class="music-info">
+                <div class="music-cover">
+                    <div class="vinyl-disc">
+                        <div class="vinyl-center"></div>
+                    </div>
+                </div>
+                <div class="music-details">
+                    <h3 class="music-title">Wake Me Up</h3>
+                    <p class="music-artist">Avicii</p>
+                </div>
+            </div>
+            <div class="music-controls">
+                <button class="control-btn prev-btn">⏮</button>
+                <button class="control-btn play-btn" id="playBtn">▶</button>
+                <button class="control-btn next-btn">⏭</button>
+            </div>
+            <div class="music-progress">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+                <div class="time-display">
+                    <span id="currentTime">0:00</span>
+                    <span id="totalTime">0:00</span>
+                </div>
+            </div>
+            <div class="volume-control">
+                <span class="volume-icon">🔊</span>
+                <input type="range" class="volume-slider" id="volumeSlider" min="0" max="100" value="70">
+            </div>
+        </div>
+        <audio id="audioPlayer" loop preload="metadata" crossorigin="anonymous">
+            <!-- Wake Me Up - Avicii -->
+            <source src="mp3/Wake Me Up.mp3" type="audio/mpeg">
+            
+            <!-- Fallback formats -->
+            <source src="mp3/Wake Me Up.ogg" type="audio/ogg">
+            <source src="mp3/Wake Me Up.wav" type="audio/wav">
+            
+            Trình duyệt của bạn không hỗ trợ audio element.
+        </audio>
+    </section>
+
+    <footer class="fade-in fade-in-delay-4">
+        <p>© 2025 HUYNH VAN TOAN| BLOG </p>
+    </footer>
+
+    <script src="js/home.js"></script>
+</body>
+</html>

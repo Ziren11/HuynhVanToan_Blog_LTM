@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Huynh Van Toan</title>
+    <link rel="stylesheet" href="css/contact.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading" id="loading">
+        <div class="loader"></div>
+    </div>
+
+    <header class="navbar fade-in">
+        <div class="logo">
+            <a href="home.html" style="text-decoration: none; color: inherit;">HUYNH VAN TOAN</a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="home.html">HOME</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="blog.html">BLOG</a></li>
+                <li><a href="contact.html" class="active">CONTACT</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main">
+        <section class="hero-section">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text-only">
+                        <h1 class="hero-title">CONTACT</h1>
+                        <p class="hero-subtitle">Let's connect and create something amazing together</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container">
+                <div class="content-wrapper">
+                    <div class="contact-form-section">
+                        <div class="form-header">
+                            <h2>Get In Touch</h2>
+                            <p>I'm always interested in new opportunities and exciting projects. Feel free to reach out!</p>
+                        </div>
+                        
+                        <form class="contact-form" id="contactForm">
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" name="name" required>
+                                <span class="error-message" id="nameError"></span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required>
+                                <span class="error-message" id="emailError"></span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="subject">Subject *</label>
+                                <input type="text" id="subject" name="subject" required>
+                                <span class="error-message" id="subjectError"></span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">Message *</label>
+                                <textarea id="message" name="message" rows="6" required></textarea>
+                                <span class="error-message" id="messageError"></span>
+                            </div>
+                            
+                            <button type="submit" class="submit-btn">
+                                <span class="btn-text">Send Message</span>
+                                <span class="btn-loading">
+                                    <i class="fas fa-spinner fa-spin"></i>
+                                    Sending...
+                                </span>
+                            </button>
+                        </form>
+                        
+                        <div class="success-message" id="successMessage">
+                            <i class="fas fa-check-circle"></i>
+                            <h3>Message Sent Successfully!</h3>
+                            <p>Thank you for reaching out. I'll get back to you as soon as possible.</p>
+                        </div>
+                    </div>
+
+                    <aside class="contact-info">
+                        <div class="info-card">
+                            <h3>Contact Information</h3>
+                            <div class="contact-item">
+                                <i class="fas fa-envelope"></i>
+                                <div>
+                                    <h4>Email</h4>
+                                    <p>huynhvantoan2k4@gmail.com</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item">
+                                <i class="fas fa-phone"></i>
+                                <div>
+                                    <h4>Phone</h4>
+                                    <p>+84 868 070 316</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="info-card">
+                            <h3>Social Media</h3>
+                            <div class="social-links">
+                                <a href="https://www.linkedin.com/in/toan-huynh-38b831389/" class="social-link" title="LinkedIn">
+                                    <i class="fab fa-linkedin-in"></i>
+                                </a>
+                                <a href="https://github.com/ziren11" class="social-link" title="GitHub">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <a href="https://www.facebook.com/toan.huynh.573227" class="social-link" title="Facebook">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                                <a href="https://x.com/3314Van56909" class="social-link" title="X">
+                                    <i class="fas fa-times"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="info-card">
+                            <h3>Quick Response</h3>
+                            <div class="response-info">
+                                <div class="response-item">
+                                    <i class="fas fa-clock"></i>
+                                    <span>Usually responds within 24 hours</span>
+                                </div>
+                                <div class="response-item">
+                                    <i class="fas fa-calendar"></i>
+                                    <span>Available for freelance projects</span>
+                                </div>
+                                <div class="response-item">
+                                    <i class="fas fa-handshake"></i>
+                                    <span>Open to collaboration opportunities</span>
+                                </div>
+                            </div>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Music Player Section -->
+    <section class="music-player-section">
+        <div class="container">
+            <div class="music-player">
+                <div class="music-info">
+                    <div class="music-cover">
+                        <div class="vinyl-disc">
+                            <div class="vinyl-center"></div>
+                        </div>
+                    </div>
+                    <div class="music-details">
+                        <h3 class="music-title">Wake Me Up</h3>
+                        <p class="music-artist">Avicii</p>
+                    </div>
+                </div>
+                <div class="music-controls">
+                    <button class="control-btn prev-btn">⏮</button>
+                    <button class="control-btn play-btn" id="playBtn">▶</button>
+                    <button class="control-btn next-btn">⏭</button>
+                </div>
+                <div class="music-progress">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                    <div class="time-display">
+                        <span id="currentTime">0:00</span>
+                        <span id="totalTime">0:00</span>
+                    </div>
+                </div>
+                <div class="volume-control">
+                    <span class="volume-icon">🔊</span>
+                    <input type="range" class="volume-slider" id="volumeSlider" min="0" max="100" value="70">
+                </div>
+            </div>
+            <audio id="audioPlayer" loop preload="metadata" crossorigin="anonymous">
+                <!-- Wake Me Up - Avicii -->
+                <source src="mp3/Wake Me Up.mp3" type="audio/mpeg">
+                
+                <!-- Fallback formats -->
+                <source src="mp3/Wake Me Up.ogg" type="audio/ogg">
+                <source src="mp3/Wake Me Up.wav" type="audio/wav">
+                
+                Your browser does not support the audio element.
+            </audio>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 HUYNH VAN TOAN| BLOG </p>
+    </footer>
+
+    <!-- EmailJS SDK -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="js/contact.js"></script>
+</body>
+</html>

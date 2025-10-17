@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Lập trình | Java & JavaScript</title>
+    <link rel="stylesheet" href="css/blog.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading" id="loading">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Floating Elements -->
+    <div class="floating-element">☕</div>
+    <div class="floating-element">⚡</div>
+    <div class="floating-element">🚀</div>
+    <div class="floating-element">💻</div>
+
+    <header class="navbar fade-in">
+        <div class="logo">
+            <a href="home.html" style="text-decoration: none; color: inherit;">HUYNH VAN TOAN</a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="home.html">HOME</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="blog.html" class="active">BLOG</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="blog-hero fade-in fade-in-delay-1">
+        <div class="hero-content">
+                <h1>LẬP TRÌNH MẠNG </h1>
+                <p>Diễn giải đơn giản, ví dụ đời thường, tự kiểm tra hiểu biết – theo phương pháp Feynman</p>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">9</span>
+                    <span class="stat-label">Bài viết</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">∞</span>
+                    <span class="stat-label">Kiến thức</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">🌐</span>
+                    <span class="stat-label">Mạng</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="filter-section fade-in fade-in-delay-2">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Tất cả</button>
+                <button class="filter-btn" data-filter="networking">Mạng</button>
+                <button class="filter-btn" data-filter="security">Bảo mật</button>
+                <button class="filter-btn" data-filter="scalability">Scalability</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Posts Section -->
+    <main class="blog-main fade-in fade-in-delay-3">
+        <div class="container">
+            <div class="blog-grid" id="blogGrid">
+                
+                <!-- Post 1: TCP/IP và Socket Programming -->
+                <article class="blog-post" data-category="networking tutorial">
+                    <div class="post-image">
+                        <div class="post-category networking">Mạng</div>
+                        <div class="post-overlay">
+                            <i class="fas fa-network-wired"></i>
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        <div class="post-meta">
+                            <span class="post-date">
+                                <i class="fas fa-calendar"></i>
+                                15/01/2025
+                            </span>
+                            <span class="post-read-time">
+                                <i class="fas fa-clock"></i>
+                                8 phút đọc
+                            </span>
+                        </div>
+                        <h2 class="post-title">Hiểu về Internet như một lập trình viên</h2>
+                        <p class="post-excerpt">IP là địa chỉ nhà, DNS là danh bạ. Gõ “google.com” là hỏi IP rồi mới kết nối.</p>
+                        <div class="post-tags">
+                            <span class="tag">TCP/IP</span>
+                            <span class="tag">Socket</span>
+                            <span class="tag">Networking</span>
+                        </div>
+                        <button class="read-more-btn" onclick="openPost(1)">
+                            Đọc tiếp <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Post 2: HTTP và RESTful API -->
+                <article class="blog-post" data-category="networking tutorial">
+                    <div class="post-image">
+                        <div class="post-category networking">Mạng</div>
+                        <div class="post-overlay">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        <div class="post-meta">
+                            <span class="post-date">
+                                <i class="fas fa-calendar"></i>
+                                18/01/2025
+                            </span>
+                            <span class="post-read-time">
+                                <i class="fas fa-clock"></i>
+                                10 phút đọc
+                            </span>
+                        </div>
+                        <h2 class="post-title">Từ gói tin đến request: Khi JavaScript gửi thư</h2>
+                        <p class="post-excerpt">Gói tin như bưu kiện; fetch() là gửi thư có địa chỉ, nội dung và chờ phản hồi.</p>
+                        <div class="post-tags">
+                            <span class="tag">HTTP</span>
+                            <span class="tag">REST API</span>
+                            <span class="tag">Web</span>
+                        </div>
+                        <button class="read-more-btn" onclick="openPost(2)">
+                            Đọc tiếp <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Post 3: WebSocket -->
+                <article class="blog-post" data-category="networking tutorial">
+                    <div class="post-image">
+                        <div class="post-category networking">Mạng</div>
+                        <div class="post-overlay">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        <div class="post-meta">
+                            <span class="post-date">
+                                <i class="fas fa-calendar"></i>
+                                22/01/2025
+                            </span>
+                            <span class="post-read-time">
+                                <i class="fas fa-clock"></i>
+                                12 phút đọc
+                            </span>
+                        </div>
+                        <h2 class="post-title">Kết nối mạng trong Java – Xây dựng Socket nhỏ đầu tiên</h2>
+                        <p class="post-excerpt">Socket là “điện thoại” giữa hai chương trình. Client gọi, server nghe – rồi chat.</p>
+                        <div class="post-tags">
+                            <span class="tag">WebSocket</span>
+                            <span class="tag">Real-time</span>
+                            <span class="tag">Communication</span>
+                        </div>
+                        <button class="read-more-btn" onclick="openPost(3)">
+                            Đọc tiếp <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Post 4: Microservices -->
+                <article class="blog-post" data-category="scalability tutorial">
+                    <div class="post-image">
+                        <div class="post-category scalability">Scalability</div>
+                        <div class="post-overlay">
+                            <i class="fas fa-sitemap"></i>
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        <div class="post-meta">
+                            <span class="post-date">
+                                <i class="fas fa-calendar"></i>
+                                25/01/2025
+                            </span>
+                            <span class="post-read-time">
+                                <i class="fas fa-clock"></i>
+                                9 phút đọc
+                            </span>
+                        </div>
+                        <h2 class="post-title">Từ code chạy trên trình duyệt đến gọi API thật</h2>
+                        <p class="post-excerpt">API là “người phục vụ”. fetch('.../users') để lấy dữ liệu và hiển thị ra HTML.</p>
+                        <div class="post-tags">
+                            <span class="tag">Microservices</span>
+                            <span class="tag">Architecture</span>
+                            <span class="tag">Distributed</span>
+                        </div>
+                        <button class="read-more-btn" onclick="openPost(4)">
+                            Đọc tiếp <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Post 5: Load Balancing -->
+                <article class="blog-post" data-category="scalability tutorial">
+                    <div class="post-image">
+                        <div class="post-category scalability">Scalability</div>
+                        <div class="post-overlay">
+                            <i class="fas fa-balance-scale"></i>
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        <div class="post-meta">
+                            <span class="post-date">
+                                <i class="fas fa-calendar"></i>
+                                28/01/2025
+                            </span>
+                            <span class="post-read-time">
+                                <i class="fas fa-clock"></i>
+                                15 phút đọc
+                            </span>
+                        </div>
+                        <h2 class="post-title">Làm backend với JavaScript – Node.js là cầu nối</h2>
+                        <p class="post-excerpt">Node.js cho JS chạy backend, trả JSON qua Express và xử lý nhiều request.</p>
+                        <div class="post-tags">
+                            <span class="tag">Load Balancing</span>
+                            <span class="tag">High Availability</span>
+                            <span class="tag">Performance</span>
+                        </div>
+                        <button class="read-more-btn" onclick="openPost(5)">
+                            Đọc tiếp <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Post 6: Network Security -->
+                <article class="blog-post" data-category="security tutorial">
+                    <div class="post-image">
+                        <div class="post-category security">Bảo mật</div>
+                        <div class="post-overlay">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        <div class="post-meta">
+                            <span class="post-date">
+                                <i class="fas fa-calendar"></i>
+                                02/02/2025
+                            </span>
+                            <span class="post-read-time">
+                                <i class="fas fa-clock"></i>
+                                11 phút đọc
+                            </span>
+                        </div>
+                        <h2 class="post-title">Realtime Communication – JS nói chuyện qua Socket.io</h2>
+                        <p class="post-excerpt">WebSocket như gọi điện, cập nhật tức thì thay vì request từng lần như HTTP.</p>
+                        <div class="post-tags">
+                            <span class="tag">Security</span>
+                            <span class="tag">HTTPS</span>
+                            <span class="tag">Authentication</span>
+                        </div>
+                        <button class="read-more-btn" onclick="openPost(6)">
+                            Đọc tiếp <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Post 7: Message Queues -->
+                <article class="blog-post" data-category="networking tutorial">
+                    <div class="post-image">
+                        <div class="post-category networking">Mạng</div>
+                        <div class="post-overlay">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        <div class="post-meta">
+                            <span class="post-date">
+                                <i class="fas fa-calendar"></i>
+                                05/02/2025
+                            </span>
+                            <span class="post-read-time">
+                                <i class="fas fa-clock"></i>
+                                7 phút đọc
+                            </span>
+                        </div>
+                        <h2 class="post-title">Xây dựng hệ thống Client–Server bằng Java & JS</h2>
+                        <p class="post-excerpt">Java backend + JS frontend nói chuyện qua HTTP/WebSocket, đồng bộ bằng JSON.</p>
+                        <div class="post-tags">
+                            <span class="tag">Message Queue</span>
+                            <span class="tag">Event-Driven</span>
+                            <span class="tag">RabbitMQ</span>
+                        </div>
+                        <button class="read-more-btn" onclick="openPost(7)">
+                            Đọc tiếp <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Post 8: CDN -->
+                <article class="blog-post" data-category="scalability tutorial">
+                    <div class="post-image">
+                        <div class="post-category scalability">Scalability</div>
+                        <div class="post-overlay">
+                            <i class="fas fa-globe-americas"></i>
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        <div class="post-meta">
+                            <span class="post-date">
+                                <i class="fas fa-calendar"></i>
+                                08/02/2025
+                            </span>
+                            <span class="post-read-time">
+                                <i class="fas fa-clock"></i>
+                                13 phút đọc
+                            </span>
+                        </div>
+                        <h2 class="post-title">API Gateway là gì và vì sao nó quan trọng</h2>
+                        <p class="post-excerpt">“Người gác cổng” định tuyến, bảo vệ và quan sát mọi request đi vào hệ thống.</p>
+                        <div class="post-tags">
+                            <span class="tag">CDN</span>
+                            <span class="tag">Performance</span>
+                            <span class="tag">Global</span>
+                        </div>
+                        <button class="read-more-btn" onclick="openPost(8)">
+                            Đọc tiếp <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Post 9: Distributed Systems -->
+                <article class="blog-post" data-category="scalability tutorial">
+                    <div class="post-image">
+                        <div class="post-category scalability">Scalability</div>
+                        <div class="post-overlay">
+                            <i class="fas fa-project-diagram"></i>
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        <div class="post-meta">
+                            <span class="post-date">
+                                <i class="fas fa-calendar"></i>
+                                12/02/2025
+                            </span>
+                            <span class="post-read-time">
+                                <i class="fas fa-clock"></i>
+                                14 phút đọc
+                            </span>
+                        </div>
+                        <h2 class="post-title">Mô phỏng quy trình thanh toán (Payment Flow)</h2>
+                        <p class="post-excerpt">Chuỗi request: xác thực, xử lý, xác nhận. Demo Java server + JS client.</p>
+                        <div class="post-tags">
+                            <span class="tag">Distributed Systems</span>
+                            <span class="tag">Scalability</span>
+                            <span class="tag">Patterns</span>
+                        </div>
+                        <button class="read-more-btn" onclick="openPost(9)">
+                            Đọc tiếp <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section fade-in fade-in-delay-4">
+        <div class="container">
+            <div class="newsletter-content">
+                <h3>Đăng ký nhận bài viết mới</h3>
+                <p>Nhận các bài diễn giải theo phương pháp Feynman: ngắn gọn, dễ hiểu, có bài tập tự kiểm tra</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <div class="form-group">
+                        <input type="email" id="newsletterEmail" placeholder="Nhập email của bạn..." required>
+                        <span class="error-message" id="newsletterError"></span>
+                    </div>
+                    <button type="submit" class="newsletter-btn">
+                        <span class="btn-text">Đăng ký</span>
+                        <span class="btn-loading">
+                            <i class="fas fa-spinner fa-spin"></i>
+                            Đang đăng ký...
+                        </span>
+                    </button>
+                </form>
+                <div class="newsletter-success" id="newsletterSuccess">
+                    <i class="fas fa-check-circle"></i>
+                    <h4>Đăng ký thành công!</h4>
+                    <p>Cảm ơn bạn đã đăng ký. Chúng tôi sẽ gửi thông báo khi có bài viết mới.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="fade-in fade-in-delay-5">
+        <p>© 2025 HUYNH VAN TOAN | FEYNMAN EXPLAINS: CODE & NETWORKING</p>
+    </footer>
+
+    <!-- Post Modal -->
+    <div class="post-modal" id="postModal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closePost()">&times;</span>
+            <div class="modal-body" id="modalBody">
+                <!-- Post content will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- EmailJS SDK -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="js/blog.js"></script>
+</body>
+</html>
